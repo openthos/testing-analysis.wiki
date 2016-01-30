@@ -1,4 +1,6 @@
 ##remix,phoenix,android-x86对比测试
+ **主要列举remix,phoenix在android-x86基础上做了哪些新功能：
+
 
 ###Remix
 1. 多窗口功能使用流畅
